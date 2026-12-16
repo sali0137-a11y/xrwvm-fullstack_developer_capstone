@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Best Cars Dealership</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    .contact-card {
+      width: 80%;
+      margin: 3% auto;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      background-color: #ffffff;
+    }
+    .contact-header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .contact-header img {
+      max-height: 260px;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 3rem;
+      border-top: 1px solid #e0e0e0;
+      padding-top: 2rem;
+    }
+    .contact-icon {
+      flex: 1;
+      min-width: 200px;
+      text-align: center;
+      border-right: 1px solid #e0e0e0;
+      padding-right: 2rem;
+    }
+    .contact-icon img {
+      max-width: 180px;
+      height: auto;
+    }
+    .contact-info {
+      flex: 2;
+      min-width: 260px;
+      text-align: center;
+      color: #1f4e79;
+    }
+    .contact-info h5 {
+      font-weight: bold;
+      margin-top: 0.9rem;
+      margin-bottom: 0.2rem;
+    }
+    .contact-info p {
+      margin: 0;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color: darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" style="font-size: larger;" aria-current="page" href="/contact">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="contact-card">
+    <div class="contact-header">
+      <img src="/static/cars.jpeg" alt="Best Cars Dealership">
+      <h1>Contact Best Cars</h1>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-icon">
+        <img src="/static/contactus.png" alt="Customer Support">
+      </div>
+
+      <div class="contact-info">
+        <h5>Contact Customer Service</h5>
+        <p>support@bestcars.com</p>
+
+        <h5>Contact our National Advertising Team</h5>
+        <p>NationalSales@bestcars.com</p>
+
+        <h5>Contact our Public Relations Team</h5>
+        <p>PR@bestcars.com</p>
+
+        <h5>Contact the Best Cars Offices</h5>
+        <p>312-611-1111</p>
+
+        <h5>Become a Best Cars Car Dealer</h5>
+        <p>Visit growwithbestcars.com</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
