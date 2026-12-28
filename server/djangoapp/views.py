@@ -1,6 +1,5 @@
 # Uncomment the required imports before adding the code
 
-from django.shortcuts import render
 from django.contrib.auth.models import User
 from django.contrib.auth import logout
 
@@ -126,13 +125,14 @@ def get_dealer_reviews(request, dealer_id):
                 sentiment_response = analyze_review_sentiments(
                     review_detail['review'])
                 if sentiment_response and 'sentiment' in sentiment_response:
-                    review_detail['sentiment'] = sentiment_response['sentiment']
+                    sentiment = sentiment_response['sentiment']
+                    review_detail['sentiment'] = sentiment
         return JsonResponse({"status": 200, "reviews": reviews})
     return JsonResponse({"status": 400, "message": "Bad Request"})
 
 
 # Create a `add_review` view to submit a review
-@csrf_exempt  # noqa: E501
+@csrf_exempt
 def add_review(request):
     if request.user.is_anonymous is False:
         data = json.loads(request.body)
