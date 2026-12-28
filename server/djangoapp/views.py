@@ -97,7 +97,8 @@ def get_cars(request):
     car_models = CarModel.objects.select_related('car_make')
     cars = []
     for car_model in car_models:
-        cars.append({"CarModel": car_model.name, "CarMake": car_model.car_make.name})
+        cars.append({"CarModel": car_model.name,
+                     "CarMake": car_model.car_make.name})
     return JsonResponse({"CarModels": cars})
 
 
@@ -128,7 +129,8 @@ def get_dealer_reviews(request, dealer_id):
         reviews = get_request(endpoint)
         if isinstance(reviews, list):
             for review_detail in reviews:
-                sentiment_response = analyze_review_sentiments(review_detail['review'])
+                sentiment_response = analyze_review_sentiments(
+                    review_detail['review'])
                 if sentiment_response and 'sentiment' in sentiment_response:
                     review_detail['sentiment'] = sentiment_response['sentiment']
         return JsonResponse({"status": 200, "reviews": reviews})
@@ -144,6 +146,7 @@ def add_review(request):
             response = post_review(data)
             return JsonResponse({"status": 200, "response": response})
         except Exception:
-            return JsonResponse({"status": 401, "message": "Error in posting review"})
+            return JsonResponse(
+                {"status": 401, "message": "Error in posting review"})
     else:
         return JsonResponse({"status": 403, "message": "Unauthorized"})
